@@ -1,2 +1,3 @@
 "Version initiale de l'application." 
 "Nouvelle fonctionnalit‚ 1" 
+"Ligne modifi‚e par A." 
